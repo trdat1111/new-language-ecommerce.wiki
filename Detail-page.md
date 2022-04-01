@@ -1,0 +1,1 @@
+![Detail page](https://github.com/trdat123/new-language-ecommerce/blob/89649649eb9b3066c6c3fb6daa3ccd4509516e03/screenshots/Screen%20Shot%202022-04-01%20at%2010.03.31.png)

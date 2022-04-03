@@ -1,2 +1,0 @@
-Welcome to the new-language-ecommerce wiki!
-![Main page](https://github.com/trdat123/new-language-ecommerce/blob/2e64fcff9d27b0e3a491311bb599edfd8fb57ea8/screenshots/Screen%20Shot%202022-04-01%20at%2010.02.54.png)
